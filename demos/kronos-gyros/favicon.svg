@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+  <defs>
+    <path id="top-arc" d="M 28,80 A 52,52 0 1,1 132,80" />
+    <path id="bottom-arc" d="M 134,82 A 54,54 0 0,1 26,82" />
+  </defs>
+
+  <!-- Solid dark circular badge -->
+  <circle cx="80" cy="80" r="78" fill="#0A0908" />
+
+  <!-- Outer crisp stamp circle -->
+  <circle cx="80" cy="80" r="74" stroke="#F5F2EC" stroke-width="3.6" />
+  <circle cx="80" cy="80" r="69.5" stroke="#F5F2EC" stroke-width="0.9" stroke-opacity="0.45" />
+
+  <!-- Curved KRONOS top text -->
+  <text
+    fill="#F5F2EC"
+    font-family="'Arial Narrow', Impact, sans-serif"
+    font-size="20"
+    font-weight="700"
+    letter-spacing="3.8"
+  >
+    <textPath href="#top-arc" startOffset="50%" text-anchor="middle">KRONOS</textPath>
+  </text>
+
+  <!-- Curved GYROS bottom text -->
+  <text
+    fill="#F5F2EC"
+    font-family="'Arial Narrow', Impact, sans-serif"
+    font-size="19"
+    font-weight="700"
+    letter-spacing="4.6"
+  >
+    <textPath href="#bottom-arc" startOffset="50%" text-anchor="middle">GYROS</textPath>
+  </text>
+
+  <!-- EST. & 26 side marks -->
+  <text
+    x="26"
+    y="84"
+    fill="#F5F2EC"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="9.5"
+    font-weight="700"
+    letter-spacing="0.8"
+    text-anchor="middle"
+  >EST.</text>
+  <text
+    x="135"
+    y="84"
+    fill="#F5F2EC"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="10"
+    font-weight="700"
+    letter-spacing="0.6"
+    text-anchor="middle"
+  >26</text>
+
+  <!-- Left laurel branch -->
+  <g stroke="#F5F2EC" stroke-width="2" stroke-linecap="round" fill="#F5F2EC">
+    <path d="M 65,112 C 47,104 43,82 54,60" fill="none" stroke-width="2" />
+    <ellipse cx="48" cy="98" rx="4.2" ry="2.2" transform="rotate(-35 48 98)" stroke="none" />
+    <ellipse cx="45" cy="87" rx="4.2" ry="2.2" transform="rotate(-15 45 87)" stroke="none" />
+    <ellipse cx="46" cy="76" rx="4.2" ry="2.2" transform="rotate(8 46 76)" stroke="none" />
+    <ellipse cx="50" cy="65" rx="3.8" ry="2" transform="rotate(28 50 65)" stroke="none" />
+    <ellipse cx="56" cy="105" rx="3.8" ry="2" transform="rotate(-55 56 105)" stroke="none" />
+  </g>
+
+  <!-- Right laurel branch -->
+  <g stroke="#F5F2EC" stroke-width="2" stroke-linecap="round" fill="#F5F2EC">
+    <path d="M 95,112 C 113,104 117,82 106,60" fill="none" stroke-width="2" />
+    <ellipse cx="112" cy="98" rx="4.2" ry="2.2" transform="rotate(35 112 98)" stroke="none" />
+    <ellipse cx="115" cy="87" rx="4.2" ry="2.2" transform="rotate(15 115 87)" stroke="none" />
+    <ellipse cx="114" cy="76" rx="4.2" ry="2.2" transform="rotate(-8 114 76)" stroke="none" />
+    <ellipse cx="110" cy="65" rx="3.8" ry="2" transform="rotate(-28 110 65)" stroke="none" />
+    <ellipse cx="104" cy="105" rx="3.8" ry="2" transform="rotate(55 104 105)" stroke="none" />
+  </g>
+
+  <!-- Center vertical gyros skewer + amber flame -->
+  <g fill="#F5F2EC" stroke="#F5F2EC" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      fill="#E59A1A"
+      d="M 80,45 C 84.5,51 87,55.5 85.5,61 C 84.5,64 82,65.5 80,65.5 C 78,65.5 75.5,64 74.5,61 C 73,55.5 75.5,51 80,45 Z"
+      stroke="none"
+    />
+    <line x1="80" y1="64" x2="80" y2="115" stroke-width="2.6" />
+    <path d="M 66,69 L 94,69 L 91.5,76 L 68.5,76 Z" stroke="none" />
+    <path d="M 68.5,78.5 L 91.5,78.5 L 89,85.5 L 71,85.5 Z" stroke="none" />
+    <path d="M 71,88 L 89,88 L 86.5,95 L 73.5,95 Z" stroke="none" />
+    <path d="M 74,97.5 L 86,97.5 L 83.5,103.5 L 76.5,103.5 Z" stroke="none" />
+    <line x1="72" y1="108" x2="88" y2="108" stroke-width="2.4" />
+  </g>
+</svg>

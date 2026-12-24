@@ -1,0 +1,9 @@
+:HL["/demos/lost-empires/_next/static/chunks/2lr5_npzfyooo.css","style"]
+:HL["/demos/lost-empires/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demos/lost-empires/_next/static/media/1c4e9d4328a7e0f9-s.p.0xf8lnqelv8sb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demos/lost-empires/_next/static/media/2810fda8f234eb20-s.p.2c0pkezzij_il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demos/lost-empires/_next/static/media/5f77ed8559e37d64-s.p.2j22bd4n1tlhh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demos/lost-empires/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demos/lost-empires/_next/static/media/ab10265f3577b832-s.p.0ceqrego09ncx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"jLqc_oTj1q5fbUD-V7qJN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

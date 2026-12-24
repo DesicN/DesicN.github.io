@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarić-In — Salon lepote</title>
+  <meta name="description" content="Salon lepote Sarić-In — frizerske usluge, nega lica, manikir, pedikir, obrve i profesionalna šminka. Zakažite svoj termin online.">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css?v=4">
+  <script src="js/main.js?v=2" defer></script>
+</head>
+<body>
+  <!-- Ambijentalni biserno-ljubičasti slojevi -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+    <div class="ambient-orb ambient-orb-3"></div>
+  </div>
+
+  <!-- Uvodna zavesa -->
+  <div id="preloader" class="preloader" role="status" aria-label="Učitavanje salona Sarić IN">
+    <div class="preloader-inner">
+      <img src="assets/logo-saric-in-full.png" alt="Frizersko-kozmetički salon Sarić IN" class="preloader-logo">
+      <div class="preloader-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Fiksirana navigacija -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Sarić IN početna">
+        <img src="assets/logo-saric-in-light.png" alt="Sarić IN — Salon lepote" class="brand-logo-img brand-logo-img--light">
+        <img src="assets/logo-saric-in-header.png" alt="" aria-hidden="true" class="brand-logo-img brand-logo-img--dark">
+      </a>
+
+      <nav class="main-nav" aria-label="Glavna navigacija">
+        <a href="#philosophy" class="nav-link" data-section="philosophy">O nama</a>
+        <a href="#services" class="nav-link" data-section="services">Usluge</a>
+        <a href="#rituals" class="nav-link" data-section="rituals">Paketi</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Galerija</a>
+        <a href="#visit" class="nav-link" data-section="visit">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-silver-outline btn-sm" data-open-booking>
+          Zakaži termin
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Animirana hero video sekcija -->
+    <section id="hero" class="hero-stage" aria-label="Uvodna prezentacija salona Sarić-In">
+      <div class="hero-sticky">
+        <div class="hero-media">
+          <video
+            class="hero-video hero-video-a is-active"
+            src="assets/hero-video.mp4?v=2"
+            poster="assets/hero-poster.jpg?v=2"
+            muted
+            playsinline
+            preload="auto"
+            aria-hidden="true"
+          ></video>
+          <video
+            class="hero-video hero-video-b"
+            src="assets/hero-video.mp4?v=2"
+            poster="assets/hero-poster.jpg?v=2"
+            muted
+            playsinline
+            preload="auto"
+            aria-hidden="true"
+          ></video>
+        </div>
+
+        <!-- Slojevi za gladak prelaz i čitljivost -->
+        <div class="hero-tint" aria-hidden="true"></div>
+        <div class="hero-scrim-left" aria-hidden="true"></div>
+        <div class="hero-scrim-top" aria-hidden="true"></div>
+        <div class="hero-scrim-vignette" aria-hidden="true"></div>
+        <div class="hero-scrim-bottom" aria-hidden="true"></div>
+        <div class="hero-veil" aria-hidden="true"></div>
+
+        <div class="container hero-content-wrap">
+          <div class="hero-content">
+            <p class="hero-eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Salon lepote
+            </p>
+            <h1 class="hero-title">
+              Nega i lepota<br>
+              <em>po vašoj meri</em>
+            </h1>
+            <p class="hero-subtitle">
+              Frizerske usluge, profesionalna nega lica, manikir, pedikir i šminka — sve na jednom mestu, u prijatnom ambijentu.
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary" data-open-booking>
+                Zakaži termin
+              </button>
+              <a href="#services" class="btn btn-ghost">
+                Pogledaj usluge
+              </a>
+            </div>
+            <p class="hero-meta">Pon – Pet 11:00 – 17:00 &middot; Subota 09:00 – 13:00<br class="hero-meta-break"><span class="hero-meta-sep"> &middot; </span>Mičurinova 46, Novi Sad</p>
+          </div>
+        </div>
+
+        <button type="button" class="hero-scroll-cue" id="scroll-to-enter" aria-label="Skroluj do sekcije O nama">
+          <span class="scroll-cue-label">Saznaj više</span>
+          <span class="scroll-cue-track" aria-hidden="true">
+            <span class="scroll-cue-pulse"></span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sekcija O nama -->
+    <section id="philosophy" class="section philosophy-section">
+      <div class="section-seam-top" aria-hidden="true"></div>
+      <img src="assets/ornament-vine.png" alt="" aria-hidden="true" class="section-vine section-vine--right">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-media reveal" style="--delay: 0ms">
+            <div class="arch-frame">
+              <div class="arch-inner">
+                <img
+                  src="assets/images/atelier-interior.png"
+                  alt="Enterijer salona Sarić IN sa udobnim stolicama, mermerom i prijatnim osvetljenjem"
+                  loading="lazy"
+                >
+              </div>
+              <img src="assets/favicon.png" alt="" aria-hidden="true" class="arch-flower" width="38" height="38">
+            </div>
+          </div>
+
+          <div class="philosophy-copy reveal" style="--delay: 140ms">
+            <span class="section-eyebrow">O nama</span>
+            <h2 class="section-title">Dobrodošli u<br><em>Sarić IN</em></h2>
+            <div class="botanical-divider" aria-hidden="true">
+              <span class="divider-wing"></span>
+              <img src="assets/favicon.png" alt="" class="divider-flower" width="22" height="22">
+              <span class="divider-wing"></span>
+            </div>
+            <p class="lead-paragraph">
+              Frizersko-kozmetički salon Sarić IN je mesto gde je fokus na kvalitetnom radu, proverenoj kozmetici i vremenu koje je u potpunosti posvećeno vama.
+            </p>
+            <p class="body-paragraph">
+              Bilo da dolazite na redovno šišanje i feniranje, osveženje lica, uredan manikir ili pripremu za važan događaj, naš cilj je da iz salona izađete zadovoljni, opušteni i sigurni u svoj izgled.
+            </p>
+
+            <div class="stats-row">
+              <div class="stat-item">
+                <span class="stat-value">12+</span>
+                <span class="stat-label">Godina iskustva</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">100%</span>
+                <span class="stat-label">Posvećenost klijentima</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Individualni</span>
+                <span class="stat-label">Pristup svakoj osobi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcija Usluge -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Naša ponuda</span>
+          <h2 class="section-title">Usluge i <em>cene</em></h2>
+          <p class="section-desc">
+            Izaberite kategoriju ispod da biste pogledali usluge, trajanje i odmah zakazali termin.
+          </p>
+        </header>
+
+        <!-- 4 vizuelne kartice kategorija -->
+        <div class="specialty-grid">
+          <button type="button" class="specialty-card reveal" style="--delay: 0ms" data-tab-target="hair">
+            <div class="specialty-img-wrap">
+              <img src="assets/images/service-hair.png" alt="Frizerske usluge i nega kose" loading="lazy">
+            </div>
+            <div class="specialty-overlay">
+              <span class="specialty-num">01</span>
+              <h3 class="specialty-name">Kosa</h3>
+              <span class="specialty-hint">Pogledaj usluge &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="specialty-card reveal" style="--delay: 90ms" data-tab-target="skin">
+            <div class="specialty-img-wrap">
+              <img src="assets/images/service-facial.png" alt="Profesionalna nega i tretmani lica" loading="lazy">
+            </div>
+            <div class="specialty-overlay">
+              <span class="specialty-num">02</span>
+              <h3 class="specialty-name">Nega lica</h3>
+              <span class="specialty-hint">Pogledaj usluge &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="specialty-card reveal" style="--delay: 180ms" data-tab-target="nails">
+            <div class="specialty-img-wrap">
+              <img src="assets/images/service-nails.png" alt="Manikir, gel lak i nega ruku" loading="lazy">
+            </div>
+            <div class="specialty-overlay">
+              <span class="specialty-num">03</span>
+              <h3 class="specialty-name">Nokti i ruke</h3>
+              <span class="specialty-hint">Pogledaj usluge &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="specialty-card reveal" style="--delay: 270ms" data-tab-target="makeup">
+            <div class="specialty-img-wrap">
+              <img src="assets/images/service-makeup.png" alt="Oblikovanje obrva i profesionalna šminka" loading="lazy">
+            </div>
+            <div class="specialty-overlay">
+              <span class="specialty-num">04</span>
+              <h3 class="specialty-name">Obrve i šminka</h3>
+              <span class="specialty-hint">Pogledaj usluge &rarr;</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Pristupačni ARIA tabovi -->
+        <div class="service-tabs-shell reveal" id="service-menu-anchor">
+          <div class="tablist-wrap">
+            <div class="service-tablist" role="tablist" aria-label="Kategorije usluga">
+              <button
+                type="button"
+                role="tab"
+                id="tab-hair"
+                class="service-tab is-active"
+                aria-selected="true"
+                aria-controls="panel-hair"
+                data-tab="hair"
+              >
+                Kosa
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-skin"
+                class="service-tab"
+                aria-selected="false"
+                aria-controls="panel-skin"
+                data-tab="skin"
+                tabindex="-1"
+              >
+                Nega lica
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-nails"
+                class="service-tab"
+                aria-selected="false"
+                aria-controls="panel-nails"
+                data-tab="nails"
+                tabindex="-1"
+              >
+                Nokti i ruke
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-makeup"
+                class="service-tab"
+                aria-selected="false"
+                aria-controls="panel-makeup"
+                data-tab="makeup"
+                tabindex="-1"
+              >
+                Obrve i šminka
+              </button>
+              <span class="tab-indicator" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="service-panels">
+            <!-- Panel 1: Kosa -->
+            <div id="panel-hair" role="tabpanel" aria-labelledby="tab-hair" class="service-panel is-active">
+              <div class="treatment-grid">
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Šišanje i feniranje</h4>
+                    <span class="treatment-price">&euro;85</span>
+                  </div>
+                  <p class="treatment-desc">Pranje, oblikovanje frizure prema vašem licu i tipu kose, i završno feniranje.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">75 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Šišanje i feniranje">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Balajaž i pramenovi</h4>
+                    <span class="treatment-price">&euro;175</span>
+                  </div>
+                  <p class="treatment-desc">Prirodno nijansiranje i posvetljivanje kose sa prelivom i zaštitnom negom.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">150 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Balajaž i pramenovi">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Dubinski tretman za kosu</h4>
+                    <span class="treatment-price">&euro;95</span>
+                  </div>
+                  <p class="treatment-desc">Intenzivna hidratacija i oporavak suve, farbane ili oštećene kose.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">60 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Dubinski tretman za kosu">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Svečana frizura i talasi</h4>
+                    <span class="treatment-price">&euro;70</span>
+                  </div>
+                  <p class="treatment-desc">Feniranje, lokne, talasi ili punđa za proslave, izlaske i posebne prilike.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">50 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Svečana frizura i talasi">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Piling i nega temena</h4>
+                    <span class="treatment-price">&euro;80</span>
+                  </div>
+                  <p class="treatment-desc">Dubinsko čišćenje temena, blaga masaža i tretman za jačanje korena kose.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">55 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Piling i nega temena">Zakaži &rarr;</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 2: Nega lica -->
+            <div id="panel-skin" role="tabpanel" aria-labelledby="tab-skin" class="service-panel" hidden>
+              <div class="treatment-grid">
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Masaža i lifting lica</h4>
+                    <span class="treatment-price">&euro;130</span>
+                  </div>
+                  <p class="treatment-desc">Ručna masaža lica i vrata koja poboljšava tonus kože, cirkulaciju i opušta mišiće.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">75 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Masaža i lifting lica">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Higijenski tretman lica</h4>
+                    <span class="treatment-price">&euro;145</span>
+                  </div>
+                  <p class="treatment-desc">Temeljno čišćenje pora, blagi piling, umirujuća maska i završna nega.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">80 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Higijenski tretman lica">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Tretman za osetljivu kožu</h4>
+                    <span class="treatment-price">&euro;115</span>
+                  </div>
+                  <p class="treatment-desc">Blaga nega koja smanjuje crvenilo, umiruje kožu i vraća joj hidrataciju.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">60 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Tretman za osetljivu kožu">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Hidratantni tretman lica</h4>
+                    <span class="treatment-price">&euro;155</span>
+                  </div>
+                  <p class="treatment-desc">Intenzivna hidratacija hijaluronom i serumima za svež, gladak i odmoran ten.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">85 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Hidratantni tretman lica">Zakaži &rarr;</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 3: Nokti i ruke -->
+            <div id="panel-nails" role="tabpanel" aria-labelledby="tab-nails" class="service-panel" hidden>
+              <div class="treatment-grid">
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Ruski manikir i BIAB</h4>
+                    <span class="treatment-price">&euro;65</span>
+                  </div>
+                  <p class="treatment-desc">Uredna obrada zanoktica i prirodno ojačavanje noktiju kvalitetnim BIAB gelom.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">70 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Ruski manikir i BIAB">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Gel lak i nail art</h4>
+                    <span class="treatment-price">&euro;85</span>
+                  </div>
+                  <p class="treatment-desc">Gel lak u boji po izboru sa diskretnim ili modernim detaljima po vašoj želji.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">90 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Gel lak i nail art">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Spa pedikir i gel lak</h4>
+                    <span class="treatment-price">&euro;78</span>
+                  </div>
+                  <p class="treatment-desc">Kompletna nega stopala, piling, sređivanje peta i uredno lakiranje noktiju.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">75 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Spa pedikir i gel lak">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Parafinski tretman za ruke</h4>
+                    <span class="treatment-price">&euro;48</span>
+                  </div>
+                  <p class="treatment-desc">Toplo pakovanje koje dubinski hrani i omekšava suvu kožu ruku.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">40 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Parafinski tretman za ruke">Zakaži &rarr;</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 4: Obrve i šminka -->
+            <div id="panel-makeup" role="tabpanel" aria-labelledby="tab-makeup" class="service-panel" hidden>
+              <div class="treatment-grid">
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Laminacija i farbanje obrva</h4>
+                    <span class="treatment-price">&euro;68</span>
+                  </div>
+                  <p class="treatment-desc">Oblikovanje, fiksiranje i farbanje obrva u nijansi koja prirodno pristaje vašem licu.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">50 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Laminacija i farbanje obrva">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Lash lift trepavica</h4>
+                    <span class="treatment-price">&euro;75</span>
+                  </div>
+                  <p class="treatment-desc">Prirodno podizanje i uvijanje trepavica sa farbanjem i keratinskom negom.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">60 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Lash lift trepavica">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Profesionalna šminka</h4>
+                    <span class="treatment-price">&euro;110</span>
+                  </div>
+                  <p class="treatment-desc">Dnevna, večernja ili svečana šminka prilagođena vašem stilu, uz parcijalne trepavice.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">75 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Profesionalna šminka">Zakaži &rarr;</button>
+                  </div>
+                </article>
+
+                <article class="treatment-card">
+                  <div class="treatment-top">
+                    <h4 class="treatment-title">Individualni čas šminkanja</h4>
+                    <span class="treatment-price">&euro;140</span>
+                  </div>
+                  <p class="treatment-desc">Praktična 1:1 obuka tokom koje učite kako da se sami lepo i lako našminkate.</p>
+                  <div class="treatment-footer">
+                    <span class="treatment-duration">90 min</span>
+                    <button type="button" class="btn-link" data-open-booking data-service="Individualni čas šminkanja">Zakaži &rarr;</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Izdvojeni paketi -->
+    <section id="rituals" class="section rituals-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Specijalna ponuda</span>
+          <h2 class="section-title">Izdvojeni <em>paketi</em></h2>
+          <p class="section-desc">
+            Kombinacije najtraženijih tretmana po povoljnijoj ceni — za dan kada želite kompletnu negu.
+          </p>
+        </header>
+
+        <!-- Izdvojeni baner -->
+        <article class="ritual-featured reveal">
+          <div class="ritual-featured-glow" aria-hidden="true"></div>
+          <div class="ritual-featured-content">
+            <div class="ritual-badge-row">
+              <span class="ritual-badge">Najtraženiji paket</span>
+              <span class="ritual-meta-pill">120 min &middot; &euro;190</span>
+            </div>
+            <h3 class="ritual-featured-title">Kompletna nega</h3>
+            <p class="ritual-featured-desc">
+              Naš najpopularniji paket koji spaja opuštanje i vidljive rezultate. Idealan kada želite da u jednom dolasku sredite i kosu i lice, ili kao poklon dragoj osobi.
+            </p>
+            <ul class="ritual-inclusions">
+              <li>Hidratantni tretman lica (60 min)</li>
+              <li>Dubinski tretman za kosu</li>
+              <li>Feniranje i osveženje</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-open-booking data-service="Kompletna nega">
+              Zakaži paket
+            </button>
+          </div>
+          <div class="ritual-featured-emblem" aria-hidden="true">
+            <img src="assets/logo-saric-in-light.png" alt="" class="ritual-brand-mark">
+          </div>
+        </article>
+
+        <!-- 2 prateća paketa -->
+        <div class="ritual-companions">
+          <article class="ritual-card reveal" style="--delay: 80ms">
+            <div class="ritual-card-header">
+              <span class="ritual-card-tag">Za izlazak</span>
+              <span class="ritual-card-meta">95 min &middot; &euro;150</span>
+            </div>
+            <h3 class="ritual-card-title">Spremna za događaj</h3>
+            <p class="ritual-card-desc">
+              Kombinacija svečanog feniranja ili talasa, laminacije obrva i brzog osveženja lica — sve što vam treba pred proslavu ili večeru.
+            </p>
+            <button type="button" class="btn btn-silver-outline" data-open-booking data-service="Spremna za događaj">
+              Zakaži paket
+            </button>
+          </article>
+
+          <article class="ritual-card reveal" style="--delay: 160ms">
+            <div class="ritual-card-header">
+              <span class="ritual-card-tag">Poseban dan</span>
+              <span class="ritual-card-meta">180 min &middot; &euro;295</span>
+            </div>
+            <h3 class="ritual-card-title">Paket za mlade</h3>
+            <p class="ritual-card-desc">
+              Mirna i bezbrižna priprema za dan venčanja: svečana frizura, priprema i hidratacija lica, dugotrajna šminka i uredan manikir.
+            </p>
+            <button type="button" class="btn btn-silver-outline" data-open-booking data-service="Paket za mlade">
+              Zakaži paket
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerija radova -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">Galerija</span>
+          <h2 class="section-title">Pogledajte <em>naše radove</em></h2>
+          <p class="section-desc">
+            Kliknite na fotografiju da je otvorite u punoj veličini.
+          </p>
+        </header>
+
+        <div class="gallery-grid">
+          <button
+            type="button"
+            class="gallery-tile reveal"
+            style="--delay: 0ms"
+            data-lightbox-index="0"
+            data-src="assets/images/atelier-interior.png"
+            data-caption="Naš salon — Uređen i miran prostor salona Sarić-In"
+          >
+            <img src="assets/images/atelier-interior.png" alt="Enterijer salona lepote Sarić-In" loading="lazy">
+            <span class="gallery-caption">
+              <span class="gallery-cat">Ambijent</span>
+              <span class="gallery-name">Naš salon</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile reveal"
+            style="--delay: 70ms"
+            data-lightbox-index="1"
+            data-src="assets/images/service-hair.png"
+            data-caption="Kosa — Zdrava, sjajna i lepo oblikovana kosa"
+          >
+            <img src="assets/images/service-hair.png" alt="Zdrava i negovana talasasta kosa" loading="lazy">
+            <span class="gallery-caption">
+              <span class="gallery-cat">Kosa</span>
+              <span class="gallery-name">Nega i frizure</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile reveal"
+            style="--delay: 140ms"
+            data-lightbox-index="2"
+            data-src="assets/images/service-facial.png"
+            data-caption="Nega lica — Tretmani serumima za svež i hidriran ten"
+          >
+            <img src="assets/images/service-facial.png" alt="Profesionalni tretman lica" loading="lazy">
+            <span class="gallery-caption">
+              <span class="gallery-cat">Nega lica</span>
+              <span class="gallery-name">Tretmani lica</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile reveal"
+            style="--delay: 210ms"
+            data-lightbox-index="3"
+            data-src="assets/images/service-nails.png"
+            data-caption="Nokti — Uredan manikir i postojan gel lak"
+          >
+            <img src="assets/images/service-nails.png" alt="Uredan manikir i gel lak na noktima" loading="lazy">
+            <span class="gallery-caption">
+              <span class="gallery-cat">Nokti</span>
+              <span class="gallery-name">Manikir i dizajn</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile reveal"
+            style="--delay: 280ms"
+            data-lightbox-index="4"
+            data-src="assets/images/service-makeup.png"
+            data-caption="Šminka i obrve — Precizno oblikovane obrve i svečana šminka"
+          >
+            <img src="assets/images/service-makeup.png" alt="Profesionalna šminka i oblikovanje obrva" loading="lazy">
+            <span class="gallery-caption">
+              <span class="gallery-cat">Šminka i obrve</span>
+              <span class="gallery-name">Šminka i stil</span>
+            </span>
+          </button>
+
+          <!-- 6. polje: Citat salona -->
+          <div class="gallery-quote-tile reveal" style="--delay: 350ms">
+            <img src="assets/favicon.png" alt="" aria-hidden="true" class="quote-flower" width="52" height="52">
+            <blockquote class="gallery-quote">
+              „Zadovoljan klijent koji nam se rado vraća naša je najveća preporuka.“
+            </blockquote>
+            <span class="gallery-quote-attr">&mdash; Sarić IN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Utisci klijenata -->
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <div class="reviews-shell reveal">
+          <span class="section-eyebrow">Utisci</span>
+          <h2 class="section-title">Šta kažu <em>naši klijenti</em></h2>
+
+          <div class="review-stage" aria-live="polite">
+            <article class="review-slide is-active" data-review-index="0">
+              <p class="review-quote">
+                „U salonu Sarić-In se uvek osećam prijatno. Kompletna nega mi je osvežila i lice i kosu, a atmosfera je mirna i bez ikakve žurbe.“
+              </p>
+              <div class="review-author">
+                <span class="author-name">Jelena P.</span>
+                <span class="author-service">Kompletna nega</span>
+              </div>
+            </article>
+
+            <article class="review-slide" data-review-index="1" hidden>
+              <p class="review-quote">
+                „Masaža i lifting lica su pun pogodak. Lice mi je posle tretmana bilo odmorno, zategnuto i hidrirano danima.“
+              </p>
+              <div class="review-author">
+                <span class="author-name">Milica S.</span>
+                <span class="author-service">Masaža i lifting lica</span>
+              </div>
+            </article>
+
+            <article class="review-slide" data-review-index="2" hidden>
+              <p class="review-quote">
+                „Nokti su urađeni uredno i precizno, trajali su više od tri nedelje bez ijedne ogrebotine. Sve pohvale za higijenu i ljubaznost.“
+              </p>
+              <div class="review-author">
+                <span class="author-name">Tamara N.</span>
+                <span class="author-service">Gel lak i nail art</span>
+              </div>
+            </article>
+
+            <article class="review-slide" data-review-index="3" hidden>
+              <p class="review-quote">
+                „Za svoje venčanje sam izabrala Paket za mlade i sve je proteklo bez stresa. Frizura i šminka su izdržale celu noć.“
+              </p>
+              <div class="review-author">
+                <span class="author-name">Ivana M.</span>
+                <span class="author-service">Paket za mlade</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="review-controls">
+            <button type="button" class="review-arrow" id="review-prev" aria-label="Prethodni utisak">
+              &larr;
+            </button>
+            <div class="review-dots" role="tablist" aria-label="Izaberi utisak klijenta">
+              <button type="button" class="review-dot is-active" data-review-dot="0" aria-label="Utisak 1" aria-selected="true"></button>
+              <button type="button" class="review-dot" data-review-dot="1" aria-label="Utisak 2" aria-selected="false"></button>
+              <button type="button" class="review-dot" data-review-dot="2" aria-label="Utisak 3" aria-selected="false"></button>
+              <button type="button" class="review-dot" data-review-dot="3" aria-label="Utisak 4" aria-selected="false"></button>
+            </div>
+            <button type="button" class="review-arrow" id="review-next" aria-label="Sledeći utisak">
+              &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt i poseta -->
+    <section id="visit" class="section visit-section">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-info reveal">
+            <span class="section-eyebrow">Kontakt</span>
+            <h2 class="section-title">Posetite <em>Sarić IN</em></h2>
+            <p class="visit-intro">
+              Radimo od ponedeljka do subote. Najbolje je da svoj termin zakažete unapred, a za sva pitanja možete nas pozvati.
+            </p>
+
+            <dl class="visit-details">
+              <div class="visit-row">
+                <dt>Adresa</dt>
+                <dd>Mičurinova 46, Novi Sad</dd>
+              </div>
+              <div class="visit-row visit-row--hours">
+                <dt>Radno vreme</dt>
+                <dd>Pon – Pet &middot; 11:00 – 17:00<br>Subotom &middot; 09:00 – 13:00<br><span class="muted-note">Nedelja: Neradna</span></dd>
+              </div>
+              <div class="visit-row">
+                <dt>Telefon</dt>
+                <dd><a href="tel:+381658060211">065 80 60 211</a></dd>
+              </div>
+              <div class="visit-row">
+                <dt>Salon</dt>
+                <dd>Frizersko-kozmetički salon Sarić IN<br><span class="muted-note">Sarić Dragana PR</span></dd>
+              </div>
+            </dl>
+
+            <div class="social-links" aria-label="Društvene mreže i galerija">
+              <a href="#visit" class="social-pill" aria-label="Sarić IN na Instagramu">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="#gallery" class="social-pill" aria-label="Pogledaj galeriju radova">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="3" />
+                  <circle cx="9" cy="10" r="1.5" fill="currentColor" stroke="none" />
+                  <path d="M5 17l4.5-4.5 3.5 3.5 2.5-2.5L19 17" />
+                </svg>
+                <span>Galerija</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-card reveal" style="--delay: 140ms">
+            <div class="visit-card-art">
+              <img src="assets/logo-saric-in-full.png" alt="Sarić IN — Hair and Beauty Salon" class="visit-card-logo">
+              <span class="map-pin-label">Mičurinova 46, Novi Sad</span>
+            </div>
+
+            <div class="visit-card-body">
+              <span class="visit-card-eyebrow">Zakazivanje</span>
+              <h3 class="visit-card-title">Zakažite svoj termin online</h3>
+              <p class="visit-card-text">
+                Izaberite tretman, osobu kod koje želite da dođete i vreme koje vam odgovara.
+              </p>
+              <button type="button" class="btn btn-primary btn-full" data-open-booking>
+                Zakaži termin
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Podnožje -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-saric-in-header.png" alt="Sarić IN" class="footer-logo">
+        <span class="footer-copy">&copy; 2026 Frizersko-kozmetički salon Sarić IN &middot; Novi Sad</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Navigacija u podnožju">
+        <a href="#philosophy">O nama</a>
+        <a href="#services">Usluge</a>
+        <a href="#rituals">Paketi</a>
+        <a href="#gallery">Galerija</a>
+        <a href="#visit">Kontakt</a>
+      </nav>
+
+      <button type="button" class="back-to-top" id="back-to-top">
+        Nazad na vrh &uarr;
+      </button>
+    </div>
+  </footer>
+
+  <!-- Mobilni meni -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <img src="assets/logo-saric-in-header.png" alt="Sarić IN" class="mobile-menu-logo">
+        <button type="button" class="icon-close" id="mobile-menu-close" aria-label="Zatvori meni">&times;</button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobilna navigacija">
+        <a href="#philosophy" class="mobile-nav-link" style="--i: 0">O nama</a>
+        <a href="#services" class="mobile-nav-link" style="--i: 1">Usluge</a>
+        <a href="#rituals" class="mobile-nav-link" style="--i: 2">Paketi</a>
+        <a href="#gallery" class="mobile-nav-link" style="--i: 3">Galerija</a>
+        <a href="#reviews" class="mobile-nav-link" style="--i: 4">Utisci</a>
+        <a href="#visit" class="mobile-nav-link" style="--i: 5">Kontakt</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <button type="button" class="btn btn-primary btn-full" data-open-booking>
+          Zakaži termin
+        </button>
+        <p class="mobile-menu-hours">Mičurinova 46, Novi Sad &middot; Pon–Pet 11–17 &middot; Sub 09–13</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bočni panel za zakazivanje -->
+  <div id="booking-drawer" class="drawer-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-eyebrow">Zakazivanje</span>
+          <h2 id="booking-title" class="drawer-title">Zakaži termin</h2>
+        </div>
+        <button type="button" class="icon-close" id="booking-close" aria-label="Zatvori formu za zakazivanje">&times;</button>
+      </div>
+
+      <form id="booking-form" class="booking-form" novalidate>
+        <div class="form-group">
+          <label for="booking-service">Tretman ili paket</label>
+          <select id="booking-service" name="service" required>
+            <optgroup label="Izdvojeni paketi">
+              <option value="Kompletna nega">Kompletna nega (120 min · €190)</option>
+              <option value="Spremna za događaj">Spremna za događaj (95 min · €150)</option>
+              <option value="Paket za mlade">Paket za mlade (180 min · €295)</option>
+            </optgroup>
+            <optgroup label="Kosa">
+              <option value="Šišanje i feniranje">Šišanje i feniranje (75 min · €85)</option>
+              <option value="Balajaž i pramenovi">Balajaž i pramenovi (150 min · €175)</option>
+              <option value="Dubinski tretman za kosu">Dubinski tretman za kosu (60 min · €95)</option>
+              <option value="Svečana frizura i talasi">Svečana frizura i talasi (50 min · €70)</option>
+              <option value="Piling i nega temena">Piling i nega temena (55 min · €80)</option>
+            </optgroup>
+            <optgroup label="Nega lica">
+              <option value="Masaža i lifting lica">Masaža i lifting lica (75 min · €130)</option>
+              <option value="Higijenski tretman lica">Higijenski tretman lica (80 min · €145)</option>
+              <option value="Tretman za osetljivu kožu">Tretman za osetljivu kožu (60 min · €115)</option>
+              <option value="Hidratantni tretman lica">Hidratantni tretman lica (85 min · €155)</option>
+            </optgroup>
+            <optgroup label="Nokti i ruke">
+              <option value="Ruski manikir i BIAB">Ruski manikir i BIAB (70 min · €65)</option>
+              <option value="Gel lak i nail art">Gel lak i nail art (90 min · €85)</option>
+              <option value="Spa pedikir i gel lak">Spa pedikir i gel lak (75 min · €78)</option>
+              <option value="Parafinski tretman za ruke">Parafinski tretman za ruke (40 min · €48)</option>
+            </optgroup>
+            <optgroup label="Obrve i šminka">
+              <option value="Laminacija i farbanje obrva">Laminacija i farbanje obrva (50 min · €68)</option>
+              <option value="Lash lift trepavica">Lash lift trepavica (60 min · €75)</option>
+              <option value="Profesionalna šminka">Profesionalna šminka (75 min · €110)</option>
+              <option value="Individualni čas šminkanja">Individualni čas šminkanja (90 min · €140)</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="booking-specialist">Stručnjak</label>
+            <select id="booking-specialist" name="specialist">
+              <option value="Prvi slobodan termin">Prvi slobodan termin</option>
+              <option value="Dragana Sarić — Frizersko-kozmetički salon">Dragana Sarić &mdash; Kosa i nega</option>
+              <option value="Jovana Kostić — Nega lica">Jovana Kostić &mdash; Nega lica</option>
+              <option value="Mina Petrović — Nokti">Mina Petrović &mdash; Nokti</option>
+              <option value="Tara Marković — Šminka">Tara Marković &mdash; Šminka</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-date">Datum</label>
+            <input type="date" id="booking-date" name="date" required>
+            <span class="field-error" id="error-date" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="label-text">Vreme</span>
+          <div class="time-slots" role="radiogroup" aria-label="Željeno vreme termina">
+            <button type="button" class="time-pill" data-time="11:00">11:00</button>
+            <button type="button" class="time-pill is-selected" data-time="12:30">12:30</button>
+            <button type="button" class="time-pill" data-time="14:00">14:00</button>
+            <button type="button" class="time-pill" data-time="15:30">15:30</button>
+            <button type="button" class="time-pill" data-time="16:30">16:30</button>
+          </div>
+          <input type="hidden" id="booking-time" name="time" value="12:30">
+        </div>
+
+        <div class="form-group">
+          <label for="booking-name">Ime i prezime</label>
+          <input type="text" id="booking-name" name="name" placeholder="Vaše ime i prezime" autocomplete="name" required>
+          <span class="field-error" id="error-name" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-contact">E-pošta ili telefon</label>
+          <input type="text" id="booking-contact" name="contact" placeholder="065 ... ili vaš e-mail" autocomplete="email" required>
+          <span class="field-error" id="error-contact" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-notes">Napomena <span class="optional-tag">(Opciono)</span></label>
+          <textarea id="booking-notes" name="notes" rows="2" placeholder="Ako imate alergije ili posebnu želju, napišite ovde..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Potvrdi termin
+        </button>
+      </form>
+
+      <!-- Potvrda rezervacije -->
+      <div id="booking-confirmation" class="booking-confirmation" hidden>
+        <div class="confirm-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="58" height="58" fill="none">
+            <circle cx="32" cy="32" r="29" stroke="rgba(210,158,255,0.45)" stroke-width="1.2" />
+            <path d="M21 33l7.5 7.5L44 24" stroke="#e6e3ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <span class="confirm-ref" id="confirm-ref">REF: SI-0000</span>
+        <h3 class="confirm-title">Zahtev je poslat</h3>
+        <p class="confirm-subtitle">
+          Hvala! Primili smo vaš zahtev za termin u salonu Sarić-In i uskoro ćemo vam se javiti za potvrdu.
+        </p>
+
+        <dl class="confirm-summary" id="confirm-summary"></dl>
+
+        <div class="confirm-actions">
+          <button type="button" class="btn btn-primary btn-full" id="booking-done">Zatvori</button>
+          <button type="button" class="btn btn-ghost btn-full" id="booking-another">Zakaži još jedan termin</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pregled fotografije (Lightbox) -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pregled galerije">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Zatvori galeriju">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Prethodna fotografija">&larr;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Sledeća fotografija">&rarr;</button>
+  </div>
+</body>
+</html>
